@@ -1,0 +1,11 @@
+node_modules
+out
+*.vsix
+.vscode-test
+*.log
+.DS_Store
+package-lock.json
+*.vsix
+check-contents/
+vsix-extracted/
+package-check.zip
